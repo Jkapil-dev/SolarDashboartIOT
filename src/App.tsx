@@ -45,7 +45,7 @@ export default function App() {
           <NavItem to="/" icon={LayoutDashboard} label="Dashboard" onClick={() => setSidebarOpen(false)} />
           <NavItem to="/3d-view" icon={Cuboid} label="3D View" onClick={() => setSidebarOpen(false)} />
           <NavItem to="/power-analysis" icon={LineChart} label="Power Analysis" onClick={() => setSidebarOpen(false)} />
-          <NavItem to="/ldr-grid" icon={Grid3X3} label="LDR Grid" onClick={() => setSidebarOpen(false)} />
+          {/* <NavItem to="/ldr-grid" icon={Grid3X3} label="LDR Grid" onClick={() => setSidebarOpen(false)} /> */}
           <NavItem to="/sensors" icon={Radio} label="Sensors" onClick={() => setSidebarOpen(false)} />
           <NavItem to="/logs" icon={Terminal} label="System Logs" onClick={() => setSidebarOpen(false)} />
           
